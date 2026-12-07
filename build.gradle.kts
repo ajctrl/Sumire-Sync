@@ -1,7 +1,7 @@
 buildscript {
     dependencies {
         // AGP's built-in Kotlin otherwise brings in the vulnerable 2.2.10 plugin.
-        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21")
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
         constraints {
             // Patch AGP's build-time dependencies, not just the APK/test classpath.
             classpath("org.bouncycastle:bcprov-jdk18on:1.87")
